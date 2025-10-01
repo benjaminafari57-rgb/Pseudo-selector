@@ -1,0 +1,74 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo Selectors</title>
+  <style>
+   
+    .hover-demo:hover {
+      background-color: rgb(432, 185, 22);
+      cursor: pointer;
+    }
+
+    a:link {
+      color: green;
+      text-decoration: none;
+    }
+
+    a:active {
+      color: blue;
+    }
+
+    
+    ul li:first-child {
+      font-weight: bold;
+      color: red;
+    }
+
+
+    .first-line-demo::first-line {
+      font-variant: small-caps;
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-Selectors </h1>
+
+  <section>
+    <h2>1. :hover</h2>
+    <p class="hover-demo">Hover over this paragraph to see the background change.</p>
+    <p>This selector applies styles when the user places their mouse over an element. It's commonly used for buttons, links, or interactive elements.</p>
+  </section>
+
+  <section>
+    <h2>2. :link</h2>
+    <a href="https://wikipedia.com">Visit wikipedia </a>
+    <p>:link targets hyperlinks that haven't been clicked yet. It helps define the default appearance of links before they're visited.</p>
+  </section>
+
+  <section>
+    <h2>3. :active</h2>
+    <a href="https://wikipedia.com">Click Me Quickly</a>
+    <p>:active applies styles when an element is being clicked or activated. It's useful for giving feedback during interaction.</p>
+  </section>
+
+  <section>
+    <h2>4. :first-child</h2>
+    <ul>
+      <li> Item one </li>
+      <li> Item two </li>
+      <li> Item three </li>
+    </ul>
+    <p>:first-child selects the first child of a parent element. In this case, the first list item is styled differently.</p>
+  </section>
+
+  <section>
+    <h2>5. ::first-line</h2>
+    <p class="first-line-demo">
+      This is the first line of a paragraph. It will appear in small caps and orange. The rest of the paragraph remains unchanged to show the effect clearly.
+    </p>
+    <p>::first-line targets only the first line of text in a block element. It's useful for stylizing introductions or headlines within paragraphs.</p>
+  </section>
+</body>
+</html>
